@@ -2,12 +2,12 @@
 ==========================
 
 在线地址（国内可用，主入口）
-  https://sans-114514-520.github.io/ba-motion-swap/
-  短链：http://spoo.me/ba-pages
+  https://sans-114514-520.github.io/
+  短链：http://spoo.me/ba-archive
 
-海外线路（部分国内网络会被 DNS 污染，打不开属正常）
-  https://ba-motion-swap.zliu07807.workers.dev/
-  短链：http://spoo.me/ba-motion-swap
+备用线路
+  https://sans-114514-520.github.io/ba-motion-swap/   （同一站点的旧路径）
+  https://ba-motion-swap.zliu07807.workers.dev/        （海外线路，国内多数网络被污染打不开）
 
 这是什么
   上游 kotonbu/ba-motion-swap 的中文镜像：换模型、换动作、调画面参数、导出图片和动图。
